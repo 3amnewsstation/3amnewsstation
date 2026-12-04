@@ -64,11 +64,37 @@
   ]
 }
 </script>
+
+        <!-- Inline styles: no extra requests, no external fonts -->
+    <style>
+        :root{color-scheme:dark}
+        *{box-sizing:border-box}
+        body{margin:0;min-height:100vh;display:flex;align-items:center;background:#0d0e12;color:#ebe7de;font:1.125rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+        main{width:100%;max-width:40rem;margin:0 auto;padding:2rem 1.25rem}
+        h1{margin:0 0 .5rem;font-size:clamp(1.6rem,8vw,3.25rem);line-height:1.1;font-weight:800;letter-spacing:-.02em;overflow-wrap:anywhere}
+        h2{margin:2rem 0 .25rem;font-size:1rem;font-weight:600;color:#a9b0bd}
+        p{margin:0 0 1.25rem}
+        .status{color:#a9b0bd;margin-bottom:2rem}
+        .notice{padding:.25rem 0 .25rem 1rem;border-left:4px solid #e5383b}
+        a{color:#f0a93b;text-decoration:underline;display:inline-block;padding:.5rem 0}
+        a:focus-visible{outline:3px solid #f0a93b;outline-offset:3px}
+        .quote{min-height:4.5rem;font-style:italic}
+    </style>
 </head>
 <body>
 
-    <h1>Hello, World!</h1>
+    <main>
+        <h1>3amnewsstation.com</h1>
+        <p class="status">This domain is parked.</p>
 
+        <p class="notice">3AM News Station is a fictional news site from the movie <em>Bloodshot</em> (2020). This domain was bought by an independent fan and is not affiliated with, endorsed by, or connected to the copyright holders of the film. All related names, trademarks and copyrights belong to their respective owners.</p>
+
+        <p>Contact: <a href="mailto:3amnewsstation@gmail.com">3amnewsstation@gmail.com</a></p>
+
+        <h2>Movie quote</h2>
+        <p class="quote"><script language="JavaScript" type="text/JavaScript" src="https://www.citatum.org/js.php?category=Movie"></script></p>
+    </main>
+    
 </body>
 </html>
 
